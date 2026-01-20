@@ -1,0 +1,25 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right,#a1c4fd,#c2e9fb);
+}
+#top{
+    background-color:lightblue;
+    text-align: center;
+   padding: 20px; 
+}
+.ABOUT{
+border: 2px solid gray;
+padding: 15px;
+text-transform: capitalize;
+}
+.SKILL UL{
+list-style-type: square;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align:center ;
+    padding: 10px;}
+    .cert1-img{
+        padding: 45px;
+    }
